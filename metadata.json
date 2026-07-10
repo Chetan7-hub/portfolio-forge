@@ -1,0 +1,6 @@
+{
+  "name": "PortfolioForge",
+  "description": "A bold Neo-Brutalist portfolio CMS where developers can build, edit, and preview custom portfolios in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
